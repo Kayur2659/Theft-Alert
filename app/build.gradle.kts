@@ -21,8 +21,8 @@ android {
         applicationId = "com.theftalert.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.1.1"
 
         // Google Safe Browsing (or Web Risk) API key. Empty = on-device checks only.
         buildConfigField("String", "SAFE_BROWSING_API_KEY", "\"${secret("SAFE_BROWSING_API_KEY")}\"")
