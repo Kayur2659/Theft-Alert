@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Theft Alert</string>
+    <string name="tagline">Warns you about phishing links in WhatsApp, SMS and email before you tap them.</string>
+    <string name="status_on">🛡️ Protection is ON</string>
+    <string name="status_off">Protection is OFF</string>
+    <string name="enable">Turn on protection</string>
+    <string name="check_title">Check a link yourself</string>
+    <string name="hint">Paste a link or a whole message</string>
+    <string name="check">Check link</string>
+    <string name="checking">Checking…</string>
+    <string name="no_link">No link found in that text.</string>
+    <string name="report">Report as phishing</string>
+    <string name="trust">It\'s safe, stop warning me</string>
+    <string name="stats">Links you\'ve reported: %1$d\nLinks reported by the community: %2$d</string>
+    <string name="community_off">(Community sharing is off: no report server configured.)</string>
+    <string name="privacy">Privacy: Theft Alert never stores or sends your messages. Messages without a link are ignored. For messages with a link, only the link is checked.</string>
+    <string name="channel_name">Phishing alerts</string>
+    <string name="channel_desc">Warnings about dangerous links in your messages</string>
+</resources>
