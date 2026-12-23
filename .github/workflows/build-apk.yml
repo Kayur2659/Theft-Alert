@@ -1,0 +1,37 @@
+name: Build APK
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: android-actions/setup-android@v3
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      - name: Run tests
+        run: gradle :app:testDebugUnitTest
+
+      - name: Build APK
+        env:
+          # Optional: add these under GitHub repo Settings > Secrets and variables > Actions
+          SAFE_BROWSING_API_KEY: ${{ secrets.SAFE_BROWSING_API_KEY }}
+          COMMUNITY_API_URL: ${{ secrets.COMMUNITY_API_URL }}
+        run: gradle :app:assembleRelease
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TheftAlert-apk
+          path: app/build/outputs/apk/release/*.apk
